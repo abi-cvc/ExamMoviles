@@ -72,7 +72,7 @@ sqldelight {
     databases {
         create("ExamDatabase") {
             packageName.set("com.exam.moviles.database")
+            srcDirs.setFrom("src/commonMain/sqldelight")
         }
     }
-    linkSqlite.set(false)
 }
