@@ -1,0 +1,14 @@
+CREATE TABLE item (
+    id          INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    name        TEXT    NOT NULL,
+    description TEXT    NOT NULL DEFAULT ''
+);
+
+insertItem:
+INSERT INTO item (name, description) VALUES (?, ?);
+
+selectAll:
+SELECT * FROM item;
+
+deleteAll:
+DELETE FROM item;
