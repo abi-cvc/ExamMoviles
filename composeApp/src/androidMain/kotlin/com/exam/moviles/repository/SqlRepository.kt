@@ -12,7 +12,7 @@ class SqlRepository(context: Context) : DataRepository {
     private val tag = "SqlRepository"
 
     private val driver = AndroidSqliteDriver(ExamDatabase.Schema, context, "exam.db")
-    private val queries = ExamDatabase(driver).itemQueries
+    private val queries = ExamDatabase(driver).itemsQueries
 
     override suspend fun insert(item: Item): Result<Unit> = runCatching {
         Logger.debug(tag, "INSERT '${item.name}'")

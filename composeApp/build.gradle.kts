@@ -34,7 +34,7 @@ kotlin {
             implementation(compose.preview)
             implementation(libs.kotlinx.coroutines.android)
             implementation(libs.sqldelight.android.driver)
-            implementation(libs.kstore.file)
+
             implementation(libs.androidx.activity.compose)
             implementation(libs.androidx.appcompat)
         }
